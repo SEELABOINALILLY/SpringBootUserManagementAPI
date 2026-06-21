@@ -50,7 +50,7 @@ public class UserDao {
 	public List<User> fetchUser() throws SQLException
 	{
 		Connection conn=DBUtil.getConnection();
-		String query="SELECT * FROM USER";
+		String query="SELECT * FROM user";
 		PreparedStatement statement=conn.prepareStatement(query);
 		ResultSet set = statement.executeQuery();
 		   List<User> users = new ArrayList<>();
